@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: student-service
+
+server:
+  port: 8083
+
+message: "Hello from Config Server!"
