@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: grade-service
+  datasource:
+    url: jdbc:mysql://mysql:3306/grade_mcr
+    username: root
+    password: levantien29
+
+server:
+  port: 8084

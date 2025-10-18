@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: auth-service
+  datasource:
+    url: jdbc:mysql://mysql:3306/auth_mcr
+    username: root
+    password: levantien29
+
+server:
+  port: 8082
+
+jwt:
+  secret: "MyUltraStrongJwtSecretKey2025_ABC123456789!!!"
+  access-expirations: 86400000
+  refresh-expiration-ms: 604800000

@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: classroom-service
+  datasource:
+    url: jdbc:mysql://mysql:3306/classroom_mcr
+    username: root
+    password: levantien29
+
+server:
+  port: 8081

@@ -1,8 +1,10 @@
 spring:
   application:
     name: student-service
+  datasource:
+    url: jdbc:mysql://mysql:3306/student_mcr
+    username: root
+    password: levantien29
 
 server:
   port: 8083
-
-message: "Hello from Config Server!"
